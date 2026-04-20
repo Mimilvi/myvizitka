@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Милена Сафина | Программист</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">Milena<span class="logo-accent"></span></div>
+        <ul class="nav-links">
+            <li><a href="#" data-page="home" class="active">Главная</a></li>
+            <li><a href="#" data-page="about">Обо мне</a></li>
+            <li><a href="#" data-page="contents">Портфолио</a></li>
+            <li><a href="#" data-page="contact">Контакты</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container fade-in" id="main-content">
+    <div id="page-render"></div>
+</main>
+
+<footer>
+    <p>© 2025 Сафина Милена Артуровна | <i class="fas fa-phone-alt"></i> 8-927-943-17-09 | УКГП, программист 3 курс</p>
+</footer>
+
+<!-- Модальное окно для интерактива -->
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <i class="fas fa-check-circle"></i>
+        <h3>Спасибо за внимание!</h3>
+        <p>Свяжитесь со мной в соцсетях или по телефону. Рада новым возможностям ✨</p>
+        <button class="close-modal" id="closeModalBtn">Закрыть</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
